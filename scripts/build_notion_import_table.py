@@ -189,19 +189,19 @@ def format_date_holdbooks(text: Any) -> str:
     if not m:
         return s
     y, mo, d = m.groups()
-    return f"{int(y):04d}/{int(mo):02d}/{int(d):02d}"
+    return f"{int(y):04d}-{int(mo):02d}-{int(d):02d}"
 
 
 def format_date_dash_or_slash(text: Any) -> str:
     s = safe_text(text)
     if not s:
         return ""
-    s = s.replace("-", "/")
-    m = re.match(r"(\d{4})/(\d{1,2})/(\d{1,2})", s)
+    s = s.replace("/", "-")
+    m = re.match(r"(\d{4})-(\d{1,2})-(\d{1,2})", s)
     if not m:
         return s
     y, mo, d = m.groups()
-    return f"{int(y):04d}/{int(mo):02d}/{int(d):02d}"
+    return f"{int(y):04d}-{int(mo):02d}-{int(d):02d}"
 
 
 def clean_bwjp_series(text: Any) -> str:

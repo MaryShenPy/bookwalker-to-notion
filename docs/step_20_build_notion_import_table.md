@@ -122,7 +122,7 @@ The final CSV contains:
 #### Normalization rules  
 
 Before writing output, several formatting rules are applied:  
-- all dates are normalized to `YYYY/MM/DD`  
+- all dates are normalized to `YYYY-MM-DD`  
 - length is written as either `xxx words` or `xxx pages`  
 - price is exported as numeric value only, without currency prefix  
 - tags are exported as comma-separated values so they can be imported as multi-select options in Notion  
