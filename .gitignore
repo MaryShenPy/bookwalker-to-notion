@@ -1,0 +1,67 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+
+# IDE / Editor
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Session files
+data/session/*
+!data/session/
+!data/session/.gitkeep
+*.storage_state.json
+*bwtw_storage_state.json
+*bwjp_storage_state.json
+*readmoo_storage_state.json
+
+# Runtime data
+data/raw/*
+!data/raw/
+!data/raw/.gitkeep
+
+data/processed/*
+!data/processed/
+!data/processed/.gitkeep
+
+data/final/*
+!data/final/
+!data/final/.gitkeep
+
+data/history/*
+!data/history/
+!data/history/.gitkeep
+
+backups/*
+!backups/
+!backups/.gitkeep
+
+# Manual files
+data/manual/*
+!data/manual/
+!data/manual/.gitkeep
+!data/manual/publisher_alias_manual_sample.csv
+data/manual/publisher_alias_manual.csv
+
+# CSV exports
+*.csv
+!data/manual/publisher_alias_manual_sample.csv
+
+# Playwright / debug artifacts
+test-results/
+playwright-report/
+*.webm
+*.zip
