@@ -1,5 +1,12 @@
 # BookWalker-to-Notion
 
+> [!WARNING]
+> **This project is deprecated.**
+>
+> Due to changes in BookWalker's website structure, the existing data extraction methods are no longer reliable.
+>
+> This repository is retained for historical and educational purposes and will no longer receive updates.
+
 ## Purpose
 
 This project is designed to enrich metadata for personal ebook collections and build a clearer, more structured metadata layer before importing books into a personal library system such as Notion.
